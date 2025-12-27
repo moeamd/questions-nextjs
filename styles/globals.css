@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+:root {
+  --background: #fcfcfd; /* Very light soft gray */
+  --foreground: #1a1a1e;
+  --accent: #4f46e5;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #121214; /* Soft dark, not pitch black */
+    --foreground: #f4f4f5;
+    --accent: #818cf8;
+  }
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  transition: background-color 0.3s ease;
+  line-height: 1.6;
+}
